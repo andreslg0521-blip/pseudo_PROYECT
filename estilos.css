@@ -1,0 +1,749 @@
+/* ========== PÁGINA ========== */
+body {
+    background-color: #060b16;
+    color: white;
+    padding: 10px;
+}
+
+.container-fluid {
+    border: 3px dashed #1d4ed8;
+    border-radius: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+/* ========== BARRA Y MENU ========== */
+.barra {
+    display: flex;
+    gap: 15px;
+    padding: 10px;
+    border-radius: 15px;
+    background: linear-gradient(90deg, #1d4ed8, #047857);
+}
+
+.barra summary {
+    list-style: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.barra details a {
+    display: block;
+    color: white;
+}
+
+h1 { margin-top: 5px; }
+
+/* ========== TITULOS Y TARJETAS ========== */
+.titulo {
+    text-align: center;
+    margin-top: 15px;
+}
+
+h2 {
+    display: inline-block;
+    font-size: 22px;
+    padding: 5px 20px;
+    border: 2px dashed #34d399;
+    border-radius: 20px;
+}
+
+h3 { font-size: 18px; }
+
+.explica { display: block; font-size: 14px; margin-bottom: 10px; }
+
+.altura {
+    min-height: 170px;
+    padding: 12px;
+    border: 3px solid #060b16;
+    border-radius: 18px;
+}
+
+.altura:hover {
+    box-shadow: 0 8px 16px #2dd4bf88;
+}
+
+.azul { background-color: #14305c; }
+.verde { background-color: #0f3d3a; }
+.gris { background-color: #1e293b; }
+
+a { color: #38bdf8; }
+input, audio { max-width: 100%; }
+
+audio, video { max-width: 100%; }
+.vt { padding: 8px; background: #bae6fd; color: black; }
+body.cambio .vt { background: #2563eb; color: white; }
+
+/* Lista de estados del audio */
+.estados li { list-style: none; padding: 3px; }
+audio:playing ~ .estados .e-playing { background: #34d399; color: black; }
+audio:paused ~ .estados .e-paused { background: #34d399; color: black; }
+audio:muted ~ .estados .e-muted { background: #34d399; color: black; }
+audio:seeking ~ .estados .e-seeking { background: #34d399; color: black; }
+audio:buffering ~ .estados .e-buffering { background: #34d399; color: black; }
+audio:stalled ~ .estados .e-stalled { background: #34d399; color: black; }
+audio:volume-locked ~ .estados .e-volume-locked { background: #34d399; color: black; }
+
+/* ========== PSEUDO-CLASES ========== */
+/* ===== Interacción del usuario ===== */
+
+/* :hover */
+#caja-hover {
+    background: #2563eb;
+    color: #fff;
+}
+#caja-hover:hover {
+    background: #1d4ed8;
+    font-size: 1.4rem;
+}
+
+/* :active */
+#caja-active {
+    background: #059669;
+    color: #fff;
+    cursor: pointer;
+}
+#caja-active:active {
+    background: #047857;
+    transform: scale(.96);
+}
+
+/* :focus */
+#caja-focus {
+    background: #0e7490;
+}
+#caja-focus input:focus {
+    background: #a7f3d0;
+    color: #0b1220;
+    outline: 3px solid #a5b4fc;
+}
+
+/* :focus-visible */
+#caja-focus-visible {
+    background: #1e293b;
+}
+#caja-focus-visible button:focus-visible {
+    outline: 3px dashed #2563eb;
+    outline-offset: 4px;
+}
+
+/* :focus-within */
+#caja-focus-within:focus-within {
+    box-shadow: inset 0 0 0 2px #22d3ee;
+}
+#caja-focus-within input:focus {
+    background: #bae6fd;
+    color: #0b1220;
+}
+
+/* ===== Pseudo-clases de enlaces ===== */
+
+/* :link */
+#caja-link a:link {
+    color: #a5b4fc;
+}
+
+/* :visited */
+#caja-visited a:visited {
+    color: #34d399;
+}
+
+/* :any-link */
+#caja-any-link a:any-link {
+    font-weight: 700;
+    text-decoration: underline wavy;
+}
+
+/* :local-link */
+#caja-local-link a:local-link {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :target */
+#info:target {
+    background: #a7f3d0;
+    color: #0b1220;
+    border: 2px solid #2563eb;
+    padding: 8px;
+}
+
+/* :scope */
+@scope (#caja-scope .caja) {
+:scope {
+    background: #bae6fd;
+    color: #0b1220;
+    border: 2px solid #22d3ee;
+}
+:scope > p {
+    color: #d50000;
+    margin: 0;
+}
+}
+
+/* ===== Pseudo-clases de formularios ===== */
+
+/* :enabled */
+#caja-enabled input:enabled {
+    background: #4ade80;
+    color: #0b1220;
+}
+
+/* :disabled */
+#caja-disabled input:disabled {
+    background: #fca5a5;
+    color: #0b1220;
+    cursor: not-allowed;
+}
+
+/* :read-only */
+#caja-read-only input:read-only {
+    background: #bae6fd;
+    color: #0b1220;
+}
+
+/* :read-write */
+#caja-read-write input:read-write {
+    border: 2px solid #2e7d32;
+}
+
+/* :placeholder-shown */
+#caja-placeholder-shown input:placeholder-shown {
+    border: 2px solid #22d3ee;
+}
+
+/* :autofill */
+#caja-autofill input:autofill {
+    box-shadow: 0 0 0 40px #bae6fd inset;
+}
+
+/* :default */
+#caja-default input:default + span {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :checked */
+#caja-checked input:checked + span {
+    background: #4ade80;
+    color: #0b1220;
+    font-weight: 700;
+}
+
+/* :indeterminate */
+#caja-indeterminate input:indeterminate + span {
+    background: #fbbf24;
+    color: #0b1220;
+}
+
+/* :blank */
+#caja-blank input:blank {
+    background: #bae6fd;
+    color: #0b1220;
+}
+
+/* :required */
+#caja-required input:required {
+    border: 2px solid #22d3ee;
+}
+
+/* :optional */
+#caja-optional input:optional {
+    border: 2px solid #818cf8;
+}
+
+/* :valid */
+#caja-valid input:valid {
+    border: 3px solid #2e7d32;
+}
+
+/* :invalid */
+#caja-invalid input:invalid {
+    border: 3px solid #d50000;
+}
+
+/* :in-range */
+#caja-in-range input:in-range {
+    background: #86efac;
+    color: #0b1220;
+}
+
+/* :out-of-range */
+#caja-out-of-range input:out-of-range {
+    background: #fca5a5;
+    color: #0b1220;
+}
+
+/* :user-valid */
+#caja-user-valid input:user-valid {
+    background: #86efac;
+    color: #0b1220;
+}
+
+/* :user-invalid */
+#caja-user-invalid input:user-invalid {
+    background: #fca5a5;
+    color: #0b1220;
+}
+
+/* ===== Pseudo-clases estructurales ===== */
+
+/* :root */
+:root {
+    scrollbar-color: #34d399 #060b16;
+}
+
+/* :empty */
+#caja-empty .v:empty {
+    height: 40px;
+    background: repeating-linear-gradient(45deg,#2563eb 0 8px,#fff 8px 16px);
+}
+
+/* :first-child */
+#caja-first-child li:first-child {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :last-child */
+#caja-last-child li:last-child {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :only-child */
+#caja-only-child li:only-child {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :nth-child() */
+#caja-nth-child li:nth-child(2) {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :nth-last-child() */
+#caja-nth-last-child li:nth-last-child(2) {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :first-of-type */
+#caja-first-of-type p:first-of-type {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :last-of-type */
+#caja-last-of-type p:last-of-type {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :only-of-type */
+#caja-only-of-type p:only-of-type {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :nth-of-type() */
+#caja-nth-of-type p:nth-of-type(odd) {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :nth-last-of-type() */
+#caja-nth-last-of-type p:nth-last-of-type(1) {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* ===== Pseudo-clases funcionales y de idioma ===== */
+
+/* :is() */
+#caja-is :is(h6,p) {
+    color: #38bdf8;
+}
+
+/* :not() */
+#caja-not p:not(.no) {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* :where() */
+#caja-where :where(p) {
+    border-left: 5px solid #2563eb;
+    padding-left: 6px;
+}
+
+/* :has() */
+#caja-has:has(input:checked) {
+    background: #2563eb;
+    color: #fff;
+}
+
+/* :lang() */
+#caja-lang p:lang(en) {
+    color: #f87171;
+    font-style: italic;
+}
+
+/* :dir() */
+#caja-dir p:dir(rtl) {
+    background: #a3e635;
+    color: #0b1220;
+}
+
+/* ===== Estados de la interfaz ===== */
+
+/* :fullscreen */
+#full:fullscreen {
+    background: #2563eb;
+    display: grid;
+    place-items: center;
+}
+
+/* :modal */
+#modal:modal {
+    border: 5px solid #2563eb;
+    border-radius: 16px;
+}
+
+/* :popover-open */
+#pop:popover-open {
+    background: #a3e635;
+    color: #0b1220;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* :open */
+#caja-open details:open {
+    background: #a7f3d0;
+    color: #0b1220;
+    padding: 6px;
+}
+
+/* :picture-in-picture */
+#vpip:picture-in-picture {
+    outline: 5px solid #2563eb;
+}
+
+/* :active-view-transition */
+html:active-view-transition #caja-active-view-transition {
+    background: #2563eb;
+    color: #fff;
+}
+
+/* ===== Multimedia y subtítulos ===== */
+/* Los estados del audio están arriba */
+
+/* :past / :future */
+::cue(:past) {
+    color: yellow;
+}
+::cue(:future) {
+    color: gray;
+}
+
+/* ===== Shadow DOM y componentes ===== */
+
+/* :defined */
+#caja-defined mi-saludo:defined {
+    display: block;
+}
+
+/* :host */
+/* Está dentro del componente, en el HTML:
+:host {
+    display: block;
+    background: #a3e635;
+    color: #0b1220;
+} */
+
+/* :host() */
+/* En el HTML: :host(.claro){background:#bae6fd;color:#0b1220} */
+
+/* :host-context() */
+/* En el HTML: :host-context(.oscuro){color:#fff;background:#333} */
+
+/* :state() */
+mi-estado {
+    cursor: pointer;
+    display: block;
+    padding: 8px;
+    background: #fff;
+    color: #0b1220;
+}
+mi-estado:state(activo) {
+    background: #4ade80;
+    color: #0b1220;
+}
+
+/* :has-slotted */
+/* En el HTML: slot:has-slotted{background:#a3e635;color:#0b1220} */
+
+/* ===== Pseudo-clases de impresión (@page) ===== */
+
+/* @page :first / :left / :right */
+@page :first{margin-top:3cm}
+@page :left{margin-left:3cm}
+@page :right{margin-right:3cm}
+
+/* ========== PSEUDO-ELEMENTOS ========== */
+/* ===== Contenido y texto ===== */
+
+/* ::before */
+#caja-before p::before {
+    content: "» ";
+}
+
+/* ::after */
+#caja-after p::after {
+    content: " (fin)";
+}
+
+/* ::first-letter */
+#caja-first-letter p::first-letter {
+    font-size: 2.5rem;
+    color: #38bdf8;
+    float: left;
+    margin-right: 4px;
+}
+
+/* ::first-line */
+#caja-first-line p::first-line {
+    color: #4ade80;
+    font-weight: 700;
+}
+
+/* ::selection */
+#caja-selection p::selection {
+    background: #2563eb;
+    color: #fff;
+}
+
+/* ::marker */
+#caja-marker li::marker {
+    content: "» ";
+}
+
+/* ::highlight() */
+::highlight(buscar) {
+    background: #a3e635;
+    color: #000;
+}
+
+/* ::target-text */
+::target-text {
+    background: #4ade80;
+    color: #0b1220;
+}
+
+/* ::spelling-error */
+#caja-spelling-error ::spelling-error {
+    text-decoration: underline wavy #d50000;
+}
+
+/* ::grammar-error */
+#caja-grammar-error ::grammar-error {
+    text-decoration: underline wavy #2e7d32;
+}
+
+/* ===== Formularios y controles ===== */
+
+/* ::placeholder */
+#caja-placeholder input::placeholder {
+    color: #7dd3fc;
+    font-style: italic;
+}
+
+/* ::file-selector-button */
+#caja-file-selector-button input::file-selector-button {
+    background: #2563eb;
+    color: #fff;
+    border: 0;
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+/* ::picker() */
+.bonito,.bonito::picker(select) {
+    appearance: base-select;
+}
+.bonito::picker(select) {
+    border: 3px solid #2563eb;
+    border-radius: 12px;
+}
+
+/* ::picker-icon */
+.bonito::picker-icon {
+    color: #34d399;
+}
+
+/* ::checkmark */
+.bonito option::checkmark {
+    content: "✓";
+}
+
+/* ::-webkit-slider-thumb */
+.rango {
+    -webkit-appearance: none;
+    background: #fff;
+    color: #0b1220;
+    height: 8px;
+    border-radius: 8px;
+}
+.rango::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #2563eb;
+}
+
+/* ::-webkit-progress-value */
+#caja-webkit-progress-value progress {
+    -webkit-appearance: none;
+}
+#caja-webkit-progress-value progress::-webkit-progress-bar {
+    background: #fff;
+    color: #0b1220;
+}
+#caja-webkit-progress-value progress::-webkit-progress-value {
+    background: #2563eb;
+}
+
+/* ::-webkit-meter-optimum-value */
+#caja-webkit-meter-optimum-value meter::-webkit-meter-optimum-value {
+    background: #a5b4fc;
+}
+
+/* ===== Cajas, ventanas y desplazamiento ===== */
+
+/* ::backdrop */
+#modal::backdrop {
+    background: rgba(37,99,235,.7);
+}
+
+/* ::details-content */
+#caja-details-content details::details-content {
+    background: #a7f3d0;
+    color: #0b1220;
+    padding: 0 8px;
+}
+
+/* ::-webkit-scrollbar */
+.scroll {
+    height: 90px;
+    overflow: auto;
+    background: #fff;
+    color: #0b1220;
+}
+.scroll::-webkit-scrollbar {
+    width: 12px;
+}
+.scroll::-webkit-scrollbar-thumb {
+    background: #2563eb;
+    border-radius: 8px;
+}
+
+/* ::column */
+.columnas {
+    columns: 2;
+}
+.columnas::column {
+    scroll-snap-align: center;
+}
+
+/* ::scroll-marker, ::scroll-marker-group y ::scroll-button() */
+.carrusel {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-marker-group: after;
+}
+.carrusel>div {
+    flex: 0 0 100%;
+    height: 60px;
+    background: #fff;
+    color: #0b1220;
+    text-align: center;
+    scroll-snap-align: center;
+}
+.carrusel>div::scroll-marker {
+    content: "";
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fff;
+    color: #0b1220;
+    border: 2px solid #2563eb;
+}
+.carrusel>div::scroll-marker:target-current {
+    background: #2563eb;
+}
+.carrusel::scroll-marker-group {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 6px;
+}
+.carrusel::scroll-button(left) {
+    content: "◀";
+}
+.carrusel::scroll-button(right) {
+    content: "▶";
+}
+
+/* ===== Multimedia y componentes ===== */
+
+/* ::cue */
+video::cue {
+    background: #2563eb;
+    color: #fff;
+}
+
+/* ::slotted() */
+/* En el HTML: ::slotted(span){color:#d50000;font-weight:700} */
+
+/* ::part() */
+mi-parte::part(titulo) {
+    background: #a3e635;
+    color: #0b1220;
+    padding: 4px;
+}
+
+/* ===== Transiciones de vista ===== */
+
+/* ::view-transition */
+::view-transition {
+    background: rgba(37,99,235,.25);
+}
+
+/* ::view-transition-group() */
+::view-transition-group(*) {
+    animation-duration: 1s;
+}
+
+/* ::view-transition-image-pair() */
+::view-transition-image-pair(*) {
+    isolation: isolate;
+}
+
+/* ::view-transition-old() / new() */
+::view-transition-old(root) {
+    animation: 1s both salir;
+}
+::view-transition-new(root) {
+    animation: 1s both entrar;
+}
+@keyframes salir{to{opacity:0}}
+@keyframes entrar{from{opacity:0}}
+
+mi-saludo:defined {
+    background: #a3e635;
+    color: black;
+}

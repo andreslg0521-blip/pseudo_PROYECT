@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-clases</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <header>
+            <div class="row">
+
+                <!-- Barra con el menu de 3 rayitas -->
+                <nav class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 barra">
+                    <details>
+                        <summary>&#9776;</summary>
+                        <a href="index.html">Pseudo-clases</a>
+                        <a href="pseudoelementos.html">Pseudo-elementos</a>
+                    </details>
+                    <h1>Pseudo-clases</h1>
+                </nav>
+
+                <!-- Interacción del usuario -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Interacción del usuario</h2>
+                </section>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-hover">
+                    <h3>Soy hover</h3>
+                    <small class="explica">Pasa el mouse por aquí y cambia.</small>
+                    
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-active">
+                    <h3>Soy active</h3>
+                    <small class="explica">Mantén el clic y verás que cambia.</small>
+                    
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-focus">
+                    <h3>Soy focus</h3>
+                    <small class="explica">Haz clic en un campo: se resalta el que estás usando.</small>
+                    <label><input placeholder="Escribe tu nombre"></label><input placeholder="Escribe tu nombre" aria-label="Nombre">
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-focus-visible">
+                    <h3>Soy focus-visible</h3>
+                    <small class="explica">Presiona Tab hasta el botón: aparece un borde.</small>
+                    <button type="button">Llega con la tecla Tab</button>
+                </footer>
+                <nav class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 altura verde" id="caja-focus-within">
+                    <h3>Soy focus-within</h3>
+                    <small class="explica">Escribe en el campo: se marca toda la caja.</small>
+                    <input placeholder="Escribe algo">
+                </nav>
+
+                <!-- Pseudo-clases de enlaces -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Pseudo-clases de enlaces</h2>
+                </section>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-link">
+                    <h3>Soy link</h3>
+                    <small class="explica">Enlace que todavía no has visitado.</small>
+                    <a href="https://coolors.co/no-visitado" target="_blank">Paleta de Colores</a>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-visited">
+                    <h3>Soy visited</h3>
+                    <small class="explica">Cambia de color si ya visitaste el enlace.</small>
+                    <a href="https://github.com" target="_blank">Visita GitHub</a>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-any-link">
+                    <h3>Soy any-link</h3>
+                    <small class="explica">Sirve para cualquier enlace, visitado o no.</small>
+                    <a href="https://google.com" target="_blank">Google</a>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-local-link">
+                    <h3>Soy local-link</h3>
+                    <small class="explica">Es para enlaces a esta misma página. Muchos navegadores todavía no la muestran.</small>
+                    <a href="index.html">inicio</a>
+                </nav>
+                <main class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura azul" id="caja-target">
+                    <h3>Soy target</h3>
+                    <small class="explica">Dale clic al enlace: se resalta la información.</small>
+                    <a href="#info">Ver información</a><p id="info">Esta es la información</p>
+                </main>
+                <section class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura verde" id="caja-scope">
+                    <h3>Soy scope</h3>
+                    <small class="explica">Los estilos solo aplican dentro de esta cajita.</small>
+                    <div class="caja"><p>Este es un párrafo</p></div>
+                </section>
+
+                <!-- Pseudo-clases de formularios -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Pseudo-clases de formularios</h2>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-enabled">
+                    <h3>Soy enabled</h3>
+                    <small class="explica">Campo que sí se puede usar.</small>
+                    <input value="Campo habilitado">
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-disabled">
+                    <h3>Soy disabled</h3>
+                    <small class="explica">Campo bloqueado, no deja escribir.</small>
+                    <input value="No disponible" disabled>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-read-only">
+                    <h3>Soy read-only</h3>
+                    <small class="explica">Se puede leer, pero no cambiar.</small>
+                    <input value="Solo lectura" readonly>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-read-write">
+                    <h3>Soy read-write</h3>
+                    <small class="explica">Se puede leer y también editar.</small>
+                    <input value="Puedes editarme">
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-placeholder-shown">
+                    <h3>Soy placeholder-shown</h3>
+                    <small class="explica">Se marca mientras se ve el texto de ayuda. Escribe algo.</small>
+                    <input placeholder="Estoy vacío">
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-autofill">
+                    <h3>Soy autofill</h3>
+                    <small class="explica">Cambia si el navegador llena el correo por ti.</small>
+                    <form><input name="email" type="email" autocomplete="email" placeholder="Autocompleta tu correo"></form>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-default">
+                    <h3>Soy default</h3>
+                    <small class="explica">Marca la opción que venía elegida desde el inicio.</small>
+                    <form><label><input type="radio" name="r" checked> <span>Por defecto</span></label> <label><input type="radio" name="r"> <span>Otra</span></label></form>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-checked">
+                    <h3>Soy checked</h3>
+                    <small class="explica">Marca la casilla y cambia.</small>
+                    <label><input type="checkbox"> <span>Acepto</span></label>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-indeterminate">
+                    <h3>Soy indeterminate</h3>
+                    <small class="explica">Casilla a medias: ni marcada ni desmarcada.</small>
+                    <label><input type="checkbox" id="indet"> <span>Estado indeterminado</span></label>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-blank">
+                    <h3>Soy blank</h3>
+                    <small class="explica">Es para campos vacíos. Muchos navegadores todavía no la muestran.</small>
+                    <input placeholder="Vacío">
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-required">
+                    <h3>Soy required</h3>
+                    <small class="explica">Campo obligatorio.</small>
+                    <input required placeholder="Nombre obligatorio">
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-optional">
+                    <h3>Soy optional</h3>
+                    <small class="explica">Campo que puedes dejar vacío.</small>
+                    <input placeholder="Campo opcional">
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-valid">
+                    <h3>Soy valid</h3>
+                    <small class="explica">El dato está bien escrito. Prueba borrando la arroba.</small>
+                    <input type="email" value="correo@ejemplo.com">
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-invalid">
+                    <h3>Soy invalid</h3>
+                    <small class="explica">El dato está mal. Agrégale @ y algo para corregirlo.</small>
+                    <input type="email" value="correo-malo">
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-in-range">
+                    <h3>Soy in-range</h3>
+                    <small class="explica">El número está entre 1 y 20.</small>
+                    <input type="number" min="1" max="20" value="15">
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-out-of-range">
+                    <h3>Soy out-of-range</h3>
+                    <small class="explica">El número se sale de 1 a 20.</small>
+                    <input type="number" min="1" max="20" value="50">
+                </section>
+                <footer class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura azul" id="caja-user-valid">
+                    <h3>Soy user-valid</h3>
+                    <small class="explica">Escribe algo y haz clic afuera: se pone verde.</small>
+                    <input required placeholder="Escribe y sal del campo">
+                </footer>
+                <nav class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura verde" id="caja-user-invalid">
+                    <h3>Soy user-invalid</h3>
+                    <small class="explica">Escribe un correo mal y haz clic afuera: se pone rojo.</small>
+                    <input type="email" placeholder="Escribe mal y sal del campo">
+                </nav>
+
+                <!-- Pseudo-clases estructurales -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Pseudo-clases estructurales</h2>
+                </section>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-root">
+                    <h3>Soy root</h3>
+                    <small class="explica">Es toda la página: aquí cambia el color de su barra de desplazamiento.</small>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-empty">
+                    <h3>Soy empty</h3>
+                    <small class="explica">Pinta un elemento que no tiene nada adentro.</small>
+                    <div class="v"></div>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-first-child">
+                    <h3>Soy first-child</h3>
+                    <small class="explica">Pinta el primer hijo de la lista.</small>
+                    <ul><li>Uno</li><li>Dos</li><li>Tres</li></ul>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-last-child">
+                    <h3>Soy last-child</h3>
+                    <small class="explica">Pinta el último hijo de la lista.</small>
+                    <ul><li>Uno</li><li>Dos</li><li>Tres</li></ul>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-only-child">
+                    <h3>Soy only-child</h3>
+                    <small class="explica">Pinta un elemento que no tiene hermanos.</small>
+                    <ul><li>Soy hijo único</li></ul>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-nth-child">
+                    <h3>Soy nth-child</h3>
+                    <small class="explica">Pinta el que está en la posición que digas (aquí el 2).</small>
+                    <ul><li>Uno</li><li>Dos</li><li>Tres</li></ul>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-nth-last-child">
+                    <h3>Soy nth-last-child</h3>
+                    <small class="explica">Igual, pero contando desde el final.</small>
+                    <ul><li>Uno</li><li>Dos</li><li>Tres</li><li>Cuatro</li></ul>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-first-of-type">
+                    <h3>Soy first-of-type</h3>
+                    <small class="explica">El primero de su tipo (el primer párrafo).</small>
+                    <div><h6>Título</h6><p>Primer párrafo</p><p>Segundo</p></div>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-last-of-type">
+                    <h3>Soy last-of-type</h3>
+                    <small class="explica">El último de su tipo (el último párrafo).</small>
+                    <div><p>Primero</p><p>Último párrafo</p><span>Un span</span></div>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-only-of-type">
+                    <h3>Soy only-of-type</h3>
+                    <small class="explica">El único de su tipo (solo hay un párrafo).</small>
+                    <div><p>Único párrafo</p><span>Un span</span></div>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-nth-of-type">
+                    <h3>Soy nth-of-type</h3>
+                    <small class="explica">Por posición según el tipo (aquí los impares).</small>
+                    <div><p>Uno</p><p>Dos</p><p>Tres</p></div>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-nth-last-of-type">
+                    <h3>Soy nth-last-of-type</h3>
+                    <small class="explica">Por tipo, contando desde el final.</small>
+                    <div><p>Uno</p><p>Dos</p><p>Tres</p></div>
+                </nav>
+
+                <!-- Pseudo-clases funcionales y de idioma -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Pseudo-clases funcionales y de idioma</h2>
+                </section>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-is">
+                    <h3>Soy is</h3>
+                    <small class="explica">Junta varios selectores en una sola regla.</small>
+                    <h6>Título</h6><p>Párrafo</p>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-not">
+                    <h3>Soy not</h3>
+                    <small class="explica">Pinta todos menos el que excluyas.</small>
+                    <p>Sí me pintan</p><p class="no">A mí no</p>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-where">
+                    <h3>Soy where</h3>
+                    <small class="explica">Como :is, pero es muy fácil de sobrescribir.</small>
+                    <p>Estilo con especificidad cero</p>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-has">
+                    <h3>Soy has</h3>
+                    <small class="explica">Marca la casilla: cambia la caja que la contiene.</small>
+                    <label><input type="checkbox"> Márcame y cambia toda la caja</label>
+                </nav>
+                <main class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura azul" id="caja-lang">
+                    <h3>Soy lang</h3>
+                    <small class="explica">Cambia según el idioma del texto (aquí inglés).</small>
+                    <p lang="es">Hola mundo</p><p lang="en">Hello world</p>
+                </main>
+                <section class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura verde" id="caja-dir">
+                    <h3>Soy dir</h3>
+                    <small class="explica">Cambia según la dirección de lectura.</small>
+                    <p dir="ltr">Izquierda a derecha</p><p dir="rtl">مرحبا</p>
+                </section>
+
+                <!-- Estados de la interfaz -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Estados de la interfaz</h2>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-fullscreen">
+                    <h3>Soy fullscreen</h3>
+                    <small class="explica">Dale al botón. Para salir presiona Esc.</small>
+                    <div id="full"><button type="button" onclick="pantallaCompleta()">Pantalla completa</button></div>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-modal">
+                    <h3>Soy modal</h3>
+                    <small class="explica">Abre una ventana que bloquea el resto de la página.</small>
+                    <button type="button" onclick="abrirVentana()">Abrir modal</button><dialog id="modal"><p>Soy un modal</p><form method="dialog"><button>Cerrar</button></form></dialog>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-popover-open">
+                    <h3>Soy popover-open</h3>
+                    <small class="explica">Abre un globo. Se cierra haciendo clic afuera.</small>
+                    <button type="button" popovertarget="pop">Abrir popover</button><div id="pop" popover>Soy un popover</div>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-open">
+                    <h3>Soy open</h3>
+                    <small class="explica">Despliega el contenido y cambia el fondo.</small>
+                    <details><summary>Ábreme</summary>Contenido visible</details>
+                </section>
+                <footer class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura azul" id="caja-picture-in-picture">
+                    <h3>Soy picture-in-picture</h3>
+                    <small class="explica">Saca el video (un fondo azul) a una mini ventana.</small>
+                    <video id="vpip" src="video.webm" loop muted playsinline></video><button type="button" onclick="miniVentana()">Mini ventana</button>
+                </footer>
+                <nav class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura verde" id="caja-active-view-transition">
+                    <h3>Soy active-view-transition</h3>
+                    <small class="explica">Cambia mientras dura la animación. Dale al botón.</small>
+                    <button type="button" onclick="probarTransicion()">Iniciar transición</button>
+                </nav>
+
+                <!-- Multimedia y subtítulos -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Multimedia y subtítulos</h2>
+                </section>
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 altura gris" id="caja-audio">
+                    <h3>Soy el reproductor</h3>
+                    <small class="explica">Es un pitido de prueba. Úsalo y mira cuál estado se prende en verde.</small>
+                    <audio src="sonido.wav" controls loop></audio>
+                    <ul class="estados">
+                        <li class="e-playing"><b>:playing</b> está sonando (dale play)</li>
+                        <li class="e-paused"><b>:paused</b> está en pausa</li>
+                        <li class="e-muted"><b>:muted</b> está silenciado (clic en el parlante)</li>
+                        <li class="e-seeking"><b>:seeking</b> estás moviendo la barra (dura un instante)</li>
+                        <li class="e-buffering"><b>:buffering</b> se detuvo a cargar (aquí casi nunca pasa)</li>
+                        <li class="e-stalled"><b>:stalled</b> la descarga se trabó (aquí casi nunca pasa)</li>
+                        <li class="e-volume-locked"><b>:volume-locked</b> no deja cambiar el volumen (como en iPhone)</li>
+                    </ul>
+                </section>
+                <nav class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 altura azul" id="caja-past">
+                    <h3>Soy past y future</h3>
+                    <small class="explica">Dale play al video: en los subtítulos, amarillo es lo que ya pasó y gris lo que falta.</small>
+                    <video class="con-subtitulos" src="video.webm" controls muted playsinline></video>
+                </nav>
+
+                <!-- Shadow DOM y componentes -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Shadow DOM y componentes</h2>
+                </section>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-defined">
+                    <h3>Soy defined</h3>
+                    <small class="explica">Aplica cuando una etiqueta propia ya fue creada con JavaScript.</small>
+                    <mi-saludo>Soy un elemento definido</mi-saludo>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-host">
+                    <h3>Soy host</h3>
+                    <small class="explica">Da estilo a un componente propio desde adentro.</small>
+                    <mi-host>
+                        <template shadowrootmode="open">
+                            <style>:host { display: block; background: #a3e635; color: black; }
+                            :host(.claro) { background: #bae6fd; }
+                            :host-context(.oscuro) { background: black; color: white; }</style>
+                            Soy un componente
+                        </template>
+                    </mi-host>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-host-clase">
+                    <h3>Soy host</h3>
+                    <small class="explica">Igual, pero solo si el componente tiene cierta clase.</small>
+                    <mi-host class="claro">
+                        <template shadowrootmode="open">
+                            <style>:host { display: block; background: #a3e635; color: black; }
+                            :host(.claro) { background: #bae6fd; }
+                            :host-context(.oscuro) { background: black; color: white; }</style>
+                            Soy un componente
+                        </template>
+                    </mi-host>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-host-context">
+                    <h3>Soy host-context</h3>
+                    <small class="explica">Cambia según la caja donde esté metido el componente.</small>
+                    <div class="oscuro"><mi-host>
+                        <template shadowrootmode="open">
+                            <style>:host { display: block; background: #a3e635; color: black; }
+                            :host(.claro) { background: #bae6fd; }
+                            :host-context(.oscuro) { background: black; color: white; }</style>
+                            Soy un componente
+                        </template>
+                    </mi-host></div>
+                </nav>
+                <main class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura gris" id="caja-state">
+                    <h3>Soy state</h3>
+                    <small class="explica">Estado inventado por nosotros. Haz clic para activarlo.</small>
+                    <mi-estado>Haz clic en mí</mi-estado>
+                </main>
+                <section class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura azul" id="caja-has-slotted">
+                    <h3>Soy has-slotted</h3>
+                    <small class="explica">Aplica si al componente le metieron contenido. Muchos navegadores todavía no la muestran.</small>
+                    <mi-ranura>
+                    <template shadowrootmode="open">
+                        <style>::slotted(span) { color: #f87171; font-weight: bold; }
+                        slot:has-slotted { background: #a3e635; color: black; }</style>
+                        <slot></slot>
+                    </template>
+                    <b>Contenido en la ranura</b></mi-ranura>
+                </section>
+
+                <!-- Pseudo-clases de impresión (@page) -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Pseudo-clases de impresión (@page)</h2>
+                </section>
+                <footer class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 altura verde" id="caja-page">
+                    <h3>Soy @page first y left y right</h3>
+                    <small class="explica">Cambia los márgenes al imprimir. Mira la vista previa.</small>
+                    <button type="button" onclick="window.print()">Imprimir (Ctrl + P) para ver :first, :left y :right</button>
+                </footer>
+
+            </div>
+        </header>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

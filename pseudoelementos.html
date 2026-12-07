@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-elementos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <header>
+            <div class="row">
+
+                <!-- Barra con el menu de 3 rayitas -->
+                <nav class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 barra">
+                    <details>
+                        <summary>&#9776;</summary>
+                        <a href="index.html">Pseudo-clases</a>
+                        <a href="pseudoelementos.html">Pseudo-elementos</a>
+                    </details>
+                    <h1>Pseudo-elementos</h1>
+                </nav>
+
+                <!-- Contenido y texto -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Contenido y texto</h2>
+                </section>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-before">
+                    <h3>Soy before</h3>
+                    <small class="explica">Agrega algo antes del texto.</small>
+                    <p>Soy before</p>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-after">
+                    <h3>Soy after</h3>
+                    <small class="explica">Agrega algo después del texto.</small>
+                    <p>Soy after</p>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-first-letter">
+                    <h3>Soy first-letter</h3>
+                    <small class="explica">Da estilo solo a la primera letra.</small>
+                    <p>Soy first-letter. Este es un párrafo de ejemplo para mostrar el pseudo-elemento. Cambia el tamaño de la ventana y verás cómo se adapta el texto a las distintas pantallas.</p>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-first-line">
+                    <h3>Soy first-line</h3>
+                    <small class="explica">Da estilo solo al primer renglón.</small>
+                    <p>Soy first-line. Este es un párrafo de ejemplo para mostrar el pseudo-elemento. Cambia el tamaño de la ventana y verás cómo se adapta el texto a las distintas pantallas.</p>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-selection">
+                    <h3>Soy selection</h3>
+                    <small class="explica">Subraya el texto con el mouse y mira el color.</small>
+                    <p>Selecciona este texto con el mouse</p>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-marker">
+                    <h3>Soy marker</h3>
+                    <small class="explica">Cambia las viñetas de la lista.</small>
+                    <ul><li>Rojo</li><li>Verde</li><li>Azul</li></ul>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-highlight">
+                    <h3>Soy highlight</h3>
+                    <small class="explica">Resalta una palabra elegida con JavaScript.</small>
+                    <p id="resaltar">Soy highlight: JavaScript resalta esta palabra.</p>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-target-text">
+                    <h3>Soy target-text</h3>
+                    <small class="explica">Resalta un texto al llegar por enlace. Puede no funcionar abriendo el archivo directo.</small>
+                    <a href="#:~:text=texto%20buscado" target="_blank">Ir al texto</a><p>Este es el texto buscado.</p>
+                </footer>
+                <nav class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura gris" id="caja-spelling-error">
+                    <h3>Soy spelling-error</h3>
+                    <small class="explica">Haz clic en el texto: se subraya la mala ortografía.</small>
+                    <div contenteditable spellcheck="true" lang="es">Holaa, tengo errorez (haz clic)</div>
+                </nav>
+                <main class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura azul" id="caja-grammar-error">
+                    <h3>Soy grammar-error</h3>
+                    <small class="explica">Haz clic: marca errores de gramática, si el navegador los revisa.</small>
+                    <div contenteditable spellcheck="true" lang="en">He go to school (click)</div>
+                </main>
+
+                <!-- Formularios y controles -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Formularios y controles</h2>
+                </section>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-placeholder">
+                    <h3>Soy placeholder</h3>
+                    <small class="explica">Da estilo al texto de ayuda del campo.</small>
+                    <input placeholder="Soy placeholder">
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-file-selector-button">
+                    <h3>Soy file-selector-button</h3>
+                    <small class="explica">Da estilo al botón para subir archivos.</small>
+                    <input type="file">
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-picker">
+                    <h3>Soy picker</h3>
+                    <small class="explica">Da estilo a la lista que se abre. Haz clic.</small>
+                    <select class="bonito"><option>Azul</option><option>Verde</option></select>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-picker-icon">
+                    <h3>Soy picker-icon</h3>
+                    <small class="explica">Da estilo a la flechita de la lista.</small>
+                    <select class="bonito"><option>Opción 1</option><option>Opción 2</option></select>
+                </main>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-checkmark">
+                    <h3>Soy checkmark</h3>
+                    <small class="explica">Abre la lista: cambia el chulo de la opción elegida.</small>
+                    <select class="bonito"><option>Elegida</option><option>Otra</option></select>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-webkit-slider-thumb">
+                    <h3>Soy -webkit-slider-thumb</h3>
+                    <small class="explica">La bolita de la barra. Muévela.</small>
+                    <input type="range" class="rango">
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-webkit-progress-value">
+                    <h3>Soy -webkit-progress-value</h3>
+                    <small class="explica">El relleno de la barra de progreso.</small>
+                    <progress value="70" max="100"></progress>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-webkit-meter-optimum-value">
+                    <h3>Soy -webkit-meter-optimum-value</h3>
+                    <small class="explica">El relleno de un medidor en nivel bueno.</small>
+                    <meter value="0.7"></meter>
+                </main>
+
+                <!-- Cajas, ventanas y desplazamiento -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Cajas, ventanas y desplazamiento</h2>
+                </section>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-backdrop">
+                    <h3>Soy backdrop</h3>
+                    <small class="explica">El fondo detrás de una ventana. Dale al botón.</small>
+                    <button type="button" onclick="abrirVentana()">Abrir ventana</button><dialog id="modal"><p>Mira el fondo</p><form method="dialog"><button>Cerrar</button></form></dialog>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-details-content">
+                    <h3>Soy details-content</h3>
+                    <small class="explica">El contenido que se despliega. Dale clic.</small>
+                    <details><summary>Ver detalles</summary><p>Contenido con estilo</p></details>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-webkit-scrollbar">
+                    <h3>Soy -webkit-scrollbar</h3>
+                    <small class="explica">La barra para desplazarse. Baja dentro de la caja.</small>
+                    <div class="scroll">Desplázate hacia abajo.<br>Desplázate hacia abajo.<br>Desplázate hacia abajo.<br>Desplázate hacia abajo.<br>Desplázate hacia abajo.<br>Desplázate hacia abajo.<br>Desplázate hacia abajo.<br>Desplázate hacia abajo.<br></div>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-column">
+                    <h3>Soy column</h3>
+                    <small class="explica">Representa cada columna. Aquí no cambia el color.</small>
+                    <div class="columnas">Este es un párrafo de ejemplo para mostrar el pseudo-elemento. Cambia el tamaño de la ventana y verás cómo se adapta el texto a las distintas pantallas.</div>
+                </main>
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 altura verde" id="caja-scroll-marker">
+                    <h3>Soy scroll-marker · scroll-marker-group y scroll-button</h3>
+                    <small class="explica">Carrusel: usa los puntos o las flechas.</small>
+                    <div class="carrusel"><div>1</div><div>2</div><div>3</div></div>
+                </section>
+
+                <!-- Multimedia y componentes -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Multimedia y componentes</h2>
+                </section>
+                <footer class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 altura gris" id="caja-cue">
+                    <h3>Soy cue</h3>
+                    <small class="explica">Da estilo a los subtítulos. Dale play al video.</small>
+                    <video class="con-subtitulos" src="video.webm" controls muted playsinline></video>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-slotted">
+                    <h3>Soy slotted</h3>
+                    <small class="explica">Da estilo a lo que metes dentro de un componente.</small>
+                    <mi-ranura>
+                    <template shadowrootmode="open">
+                        <style>::slotted(span) { color: #f87171; font-weight: bold; }
+                        slot:has-slotted { background: #a3e635; color: black; }</style>
+                        <slot></slot>
+                    </template>
+                    <span>Soy slotted</span></mi-ranura>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-part">
+                    <h3>Soy part</h3>
+                    <small class="explica">Da estilo a una parte de un componente desde afuera.</small>
+                    <mi-parte>
+                    <template shadowrootmode="open">
+                        <style></style>
+                        <h6 part="titulo">Soy una parte</h6>
+                    </template>
+                    </mi-parte>
+                </main>
+
+                <!-- Transiciones de vista -->
+                <section class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 titulo">
+                    <h2>Transiciones de vista</h2>
+                </section>
+                <section class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-view-transition">
+                    <h3>Soy view-transition</h3>
+                    <small class="explica">La capa que cubre la página durante la animación.</small>
+                    <button type="button" onclick="probarTransicion()">Probar transición</button><div class="vt">Capa principal</div>
+                </section>
+                <footer class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura azul" id="caja-view-transition-group">
+                    <h3>Soy view-transition-group</h3>
+                    <small class="explica">Controla cuánto dura la animación.</small>
+                    <button type="button" onclick="probarTransicion()">Probar transición</button><div class="vt">Grupo</div>
+                </footer>
+                <nav class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura verde" id="caja-view-transition-image-pair">
+                    <h3>Soy view-transition-image-pair</h3>
+                    <small class="explica">Agrupa la foto de antes y después. No se nota a simple vista.</small>
+                    <button type="button" onclick="probarTransicion()">Probar transición</button><div class="vt">Par de imágenes</div>
+                </nav>
+                <main class="col-6 col-sm-6 col-md-3 col-lg-3 col-xl-3 col-xxl-3 altura gris" id="caja-view-transition-old">
+                    <h3>Soy view-transition-old y new</h3>
+                    <small class="explica">La imagen vieja se va y la nueva aparece.</small>
+                    <button type="button" onclick="probarTransicion()">Probar transición</button><div class="vt">Antes y después</div>
+                </main>
+
+            </div>
+        </header>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
